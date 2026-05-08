@@ -15,6 +15,22 @@ curl -fsSL https://raw.githubusercontent.com/eacsai/claude-deepseek-switch/main/
 - 在 `~/.bashrc` 里追加 `source ~/claude-switch.sh`（每次开终端自动加载）
 - 安装 Claude Code skill 到 `~/.claude/skills/claude-deepseek/`，方便在 claude 里用 `/claude-deepseek` 引导式配置
 
+## 让 Claude Code 帮你装
+
+如果你机器上已经装了 Claude Code，可以直接让 claude 跑完整个流程（包括引导你保存 API key、测试连接）。
+
+**方式 A — 在已运行的 claude 会话里粘贴：**
+
+```
+请帮我安装 https://github.com/eacsai/claude-deepseek-switch ：先跑它的 install.sh，然后引导我保存 DeepSeek API key 并测试连接。
+```
+
+**方式 B — 命令行一行调起 claude：**
+
+```bash
+claude -p "请帮我安装 https://github.com/eacsai/claude-deepseek-switch ：先跑 install.sh，再引导我保存 DeepSeek API key 并测试连接"
+```
+
 ## 配置 API Key
 
 去 https://platform.deepseek.com/api_keys 生成 key，然后：
